@@ -1,1 +1,2 @@
-Repositry for my java codes.
+Repository for my java codes.
+Author - Palvi Mishra
